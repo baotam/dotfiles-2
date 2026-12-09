@@ -28,6 +28,12 @@
 [merge]
     conflictstyle = diff3
 
+[push]
+	autoSetupRemote = true
+
+[http]
+	postBuffer = 524288000
+
 [user]
     name = {{ .fullname }}
     email = {{ .gitemail }}
