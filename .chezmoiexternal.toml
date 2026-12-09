@@ -19,13 +19,6 @@
     stripComponents = 1
     refreshPeriod = "672h"
 
-["Library/Application Support/Alfred/Alfred.alfredpreferences/workflows/fatih-yavuz.alfred-string-operations"]
-    type = "archive"
-    url = "https://github.com/fatih-yavuz/alfred-string-operations/archive/master.tar.gz"
-    exact = true
-    stripComponents = 1
-    refreshPeriod = "672h"
-
 ["Library/Application Support/Alfred/Alfred.alfredpreferences/workflows/clnt.alfred-tailwindcss-docs"]
     type = "archive"
     url = "https://github.com/clnt/alfred-tailwindcss-docs/archive/master.tar.gz"

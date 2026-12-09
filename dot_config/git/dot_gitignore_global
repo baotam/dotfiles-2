@@ -29,6 +29,10 @@ Network Trash Folder
 Temporary Items
 .apdisk
 
+#Intellij
+.idea
+*.iml
+jest.custom.config.json
 # ---------------------------------------------------------------------------------------------------------------------
 # Direnv
 # Source: https://github.com/toptal/gitignore/blob/master/templates/direnv.gitignore

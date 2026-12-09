@@ -28,6 +28,17 @@
 [merge]
     conflictstyle = diff3
 
+[push]
+	autoSetupRemote = true
+
+[http]
+	postBuffer = 524288000
+
 [user]
     name = {{ .fullname }}
     email = {{ .gitemail }}
+
+# Work repos: ~/projects uses ~/.gitconfig-work (local-only, not tracked in this repo).
+# Everything else (e.g. ~/public-projects) uses the identity above.
+[includeIf "gitdir:~/projects/"]
+	path = ~/.gitconfig-work
