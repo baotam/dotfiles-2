@@ -35,20 +35,13 @@ plugins=(
   gitignore   # https://github.com/ohmyzsh/ohmyzsh/tree/master/plugins/gitignore
   golang      # https://github.com/ohmyzsh/ohmyzsh/tree/master/plugins/golang
   gpg-agent   # https://github.com/ohmyzsh/ohmyzsh/tree/master/plugins/gpg-agent
-  heroku      # https://github.com/ohmyzsh/ohmyzsh/tree/master/plugins/heroku
-  istioctl    # https://github.com/ohmyzsh/ohmyzsh/tree/master/plugins/istioctl
-  kubectl     # https://github.com/ohmyzsh/ohmyzsh/tree/master/plugins/kubectl
-  # https://github.com/ohmyzsh/ohmyzsh/tree/master/plugins/kubectx
   macos       # https://github.com/ohmyzsh/ohmyzsh/tree/master/plugins/macos
   man         # https://github.com/ohmyzsh/ohmyzsh/tree/master/plugins/man
   npm         # https://github.com/ohmyzsh/ohmyzsh/tree/master/plugins/npm
-  # https://github.com/ohmyzsh/ohmyzsh/tree/master/plugins/pass
-  # https://github.com/ohmyzsh/ohmyzsh/tree/master/plugins/ssh-agent
-  terraform   # https://github.com/ohmyzsh/ohmyzsh/tree/master/plugins/terraform
   thefuck     # https://github.com/ohmyzsh/ohmyzsh/tree/master/plugins/thefuck
   vscode      # https://github.com/ohmyzsh/ohmyzsh/tree/master/plugins/vscode
   yarn        # https://github.com/ohmyzsh/ohmyzsh/tree/master/plugins/yarn
-  #z           # https://github.com/ohmyzsh/ohmyzsh/tree/master/plugins/z
+  z           # https://github.com/ohmyzsh/ohmyzsh/tree/master/plugins/z
   zsh-syntax-highlighting
 )
 
@@ -76,16 +69,7 @@ alias z='fasd_cd -d'     # cd, same functionality as j in autojump
 alias zz='fasd_cd -d -i' # cd with interactive selection
 fpath=( ~/.zfuncs "${fpath[@]}" )
 freload() { while (( $# )); do; unfunction $1; autoload -U $1; shift; done }
-#autoload -Uz helm
-#autoload -Uz kc
-#autoload -Uz ks
 
-# ---------------------------------------------------------------------------------------------------------------------
-# Android Studio
-# ---------------------------------------------------------------------------------------------------------------------
-#export ANDROID_HOME="$HOME/Library/Android/sdk"
-#export ANDROID_SDK_ROOT="$HOME/Library/Android/sdk"
-#export PATH=$PATH:$ANDROID_HOME/cmdline-tools/latest/bin; PATH=$PATH:$ANDROID_HOME/emulator; PATH=$PATH:$ANDROID_HOME/platform-tools
 
 # ---------------------------------------------------------------------------------------------------------------------
 # Bat
@@ -113,13 +97,6 @@ export DIRENV_LOG_FORMAT=""
 # ---------------------------------------------------------------------------------------------------------------------
 export GOPATH=$HOME/go 
 export PATH=$PATH:$GOPATH/bin
-
-# ---------------------------------------------------------------------------------------------------------------------
-# Google Cloud SDK
-# ---------------------------------------------------------------------------------------------------------------------
-#source "$(brew --prefix)/Caskroom/google-cloud-sdk/latest/google-cloud-sdk/completion.zsh.inc"
-#source "$(brew --prefix)/Caskroom/google-cloud-sdk/latest/google-cloud-sdk/path.zsh.inc"
-
 # ---------------------------------------------------------------------------------------------------------------------
 # Homebrew
 # ---------------------------------------------------------------------------------------------------------------------
@@ -144,26 +121,11 @@ export SSH_AUTH_SOCK=$HOME/Library/Containers/com.maxgoedjen.Secretive.SecretAge
 # ---------------------------------------------------------------------------------------------------------------------
 eval "$(starship init zsh)"
 
-# ---------------------------------------------------------------------------------------------------------------------
-# Terraform
-# ---------------------------------------------------------------------------------------------------------------------
-# https://github.com/hashicorp/terraform/issues/21271#issuecomment-491424517
-#unsetopt nomatch
 
 # ---------------------------------------------------------------------------------------------------------------------
 # TheFuck
 # ---------------------------------------------------------------------------------------------------------------------
 eval "$(thefuck --alias)"
-
-# ---------------------------------------------------------------------------------------------------------------------
-# Volta
-# ---------------------------------------------------------------------------------------------------------------------
-export VOLTA_HOME="$HOME/.volta"
-export PATH="$VOLTA_HOME/bin:$PATH"
-
-# https://github.com/volta-cli/volta/issues/927
-volta-migrate --no-create 1>/dev/null 
-
 # ---------------------------------------------------------------------------------------------------------------------
 # Other stuff (may be legacy)
 # ---------------------------------------------------------------------------------------------------------------------

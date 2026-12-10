@@ -9,15 +9,6 @@
 #defaults write com.if.Amphetamine "Start Session At Launch" -bool true
 
 # ---------------------------------------------------------------------------------------------------------------------
-# Docker settings
-# ---------------------------------------------------------------------------------------------------------------------
-# Disable automatic updates
-killall Docker
-defaults write com.docker.docker SUAutomaticallyUpdate -bool false
-defaults write com.docker.docker SUEnableAutomaticChecks -bool false
-open -a Docker
-
-# ---------------------------------------------------------------------------------------------------------------------
 # GPG settings
 # ---------------------------------------------------------------------------------------------------------------------
 gpg-connect-agent reloadagent /bye
