@@ -1,3 +1,5 @@
+# Codec library for encoding and decoding AV1 video streams
+brew "aom"
 # General-purpose data compression with high compression ratio
 brew "xz"
 # Official Amazon AWS command-line interface
@@ -12,8 +14,6 @@ brew "freetype"
 brew "coreutils"
 # Emacs dependency management
 brew "cask"
-# Schema and validator for YAML
-brew "yamale"
 # Manage your dotfiles across multiple diverse machines, securely
 brew "chezmoi"
 # Load/unload environment variables based on $PWD
@@ -42,6 +42,10 @@ brew "go"
 brew "gopass"
 # Gopass Browser Bindings
 brew "gopass-jsonapi"
+# OpenType text shaping engine
+brew "harfbuzz"
+# Library to render SVG files using Cairo
+brew "librsvg"
 # Graph visualization software from AT&T and Bell Labs
 brew "graphviz"
 # Simple zero-configuration command-line HTTP server
@@ -112,6 +116,8 @@ brew "trippy"
 brew "watch"
 # Internet file retriever
 brew "wget"
+# Schema and validator for YAML
+brew "yamale"
 # Linter for YAML files
 brew "yamllint"
 # JavaScript package manager
@@ -122,6 +128,8 @@ brew "ykman"
 brew "yq"
 # Additional completion definitions for zsh
 brew "zsh-completions"
+# Terminal interface for Antigravity agents
+cask "antigravity-cli"
 # Terminal-based AI coding assistant
 cask "claude-code"
 # OpenAI's coding agent that runs in your terminal
@@ -178,8 +186,6 @@ cask "quicklook-video"
 cask "rancher"
 # Move and resize windows using keyboard shortcuts or snap areas
 cask "rectangle"
-# Store SSH keys in the Secure Enclave
-cask "secretive"
 # Displays all open files and sockets in use by all running processes
 cask "sloth"
 # Music streaming service
@@ -205,4 +211,5 @@ vscode "gitpod.gitpod-desktop"
 vscode "ms-vscode-remote.remote-ssh"
 vscode "ms-vscode-remote.remote-ssh-edit"
 vscode "ms-vscode.remote-explorer"
+go "github.com/kitproj/kit"
 npm "corepack"
