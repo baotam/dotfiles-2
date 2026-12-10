@@ -113,8 +113,8 @@ export GPG_TTY=$(tty)
 
 gpgconf --launch gpg-agent
 
-# SSH with secretive
-export SSH_AUTH_SOCK=$HOME/Library/Containers/com.maxgoedjen.Secretive.SecretAgent/Data/socket.ssh
+# SSH with secretive (disabled: use the default macOS launchd ssh-agent)
+# export SSH_AUTH_SOCK=$HOME/Library/Containers/com.maxgoedjen.Secretive.SecretAgent/Data/socket.ssh
 
 # ---------------------------------------------------------------------------------------------------------------------
 # Starship
